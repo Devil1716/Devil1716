@@ -1,58 +1,3 @@
-<a href="https://devil1716.github.io/"><picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/main/assets/folio/scifi/cover-mobile.svg" />
-  <img src="./assets/folio/scifi/cover.svg" width="100%" alt="Sharan S. | Engineering portfolio: agents, inference and interfaces." />
-</picture></a>
-
-I’m **Sharan S.**, a final-year AI &amp; ML student at Amity University Bengaluru. I build software that lets you see what an AI system actually did: which action it took, why it made a decision, and where it stopped.
-
-**Open to internships and early-career roles** in AI engineering and backend development.<br />
-[Portfolio](https://devil1716.github.io/) · [LinkedIn](https://www.linkedin.com/in/sharan-s-171816s/) · [Email me](mailto:sharan071718@gmail.com)
-
-## Selected work
-
-<a href="https://github.com/Devil1716/CognyxOS"><img src="./assets/folio/scifi/01.svg" width="100%" alt="Case 01: CognyxOS. An exploded stack represents the layers of an agent runtime." /></a>
-
-**How does an agent work across desktop environments?** CognyxOS separates the agent’s request from the environment that executes it. The runtime, platform adapters and desktop interface live in one project. [Explore CognyxOS →](https://github.com/Devil1716/CognyxOS)
-
-<a href="https://github.com/Devil1716/HackerRank-Orchestrator"><img src="./assets/folio/scifi/02.svg" width="100%" alt="Case 02: Cortex Notify. A routing junction splits a message into three possible outcomes." /></a>
-
-**Which messages deserve an interruption?** Cortex Notify uses conversation history to route WhatsApp messages to `notify`, `digest` or `mute`. Each decision includes its evidence, so you can replay it and inspect where the router got it wrong. [Inspect the router and evaluation →](https://github.com/Devil1716/HackerRank-Orchestrator)
-
-<a href="https://github.com/Devil1716/agent-phone-app"><img src="./assets/folio/scifi/03.svg" width="100%" alt="Case 03: Gemma Agent Phone. A gesture trace crosses an Android phone." /></a>
-
-**What did the agent tap?** This Gemma-based Android project makes app-control actions visible in an execution trace. Inference can run on the phone or through a laptop relay. [See the Android agent →](https://github.com/Devil1716/agent-phone-app)
-
-<a href="https://github.com/Devil1716/AgentIDE"><img src="./assets/folio/scifi/04.svg" width="100%" alt="Case 04: AgentIDE. Stacked editor windows reveal an execution trace." /></a>
-
-**What happened between the prompt and the edit?** AgentIDE puts a local-model coding agent inside a VS Code-based desktop editor. Its iteration viewer lets you follow the steps instead of looking only at the final diff. [Open AgentIDE →](https://github.com/Devil1716/AgentIDE)
-
-## Merged upstream
-
-**NVIDIA · Megatron-LM**<br />
-Fixed the `unwrap_model` import used by the elastification workflow. [Read the patch #4972](https://github.com/NVIDIA/Megatron-LM/pull/4972).
-
-**Android · Wear OS Samples**<br />
-Added [monochrome launcher icons #1415](https://github.com/android/wear-os-samples/pull/1415), extended [Gradle CI to more watch-face samples #1416](https://github.com/android/wear-os-samples/pull/1416), and refreshed the [WearOAuth sample’s build tooling #1417](https://github.com/android/wear-os-samples/pull/1417).
-
-## Elsewhere on my bench
-
-- [ARBOR](https://github.com/Devil1716/arbor-dashboard) · A robotics dashboard for control and telemetry.
-- [Shack–Hartmann reconstruction](https://github.com/Devil1716/isro-bah-challenge9-shwfs) · Reconstructing an optical wavefront from a spot pattern for the ISRO hackathon.
-- [Kosh](https://github.com/Devil1716/kosh) · An offline-first finance app for shared bills and settlements.
-
-[Browse all repositories →](https://github.com/Devil1716?tab=repositories)
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph.svg" />
-  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" width="100%" />
-</picture>
-
-<details>
-<summary><strong>Enter the original retro arcade</strong> · animated room, achievements, live repository stats and interactive quests</summary>
-
 <div align="center">
 
 <img src="./assets/hero-room.gif" width="100%" alt="Sharan S (@Devil1716) coding in a pixel art room at night" />
@@ -112,6 +57,12 @@ Added [monochrome launcher icons #1415](https://github.com/android/wear-os-sampl
 
 <img src="./assets/sss/h-7.svg" width="100%" alt="Stage 07 battle log" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph.svg" />
+  <img alt="Pac Man eating Sharan's contributions" src="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" />
+</picture>
+
 <details>
 <summary><b>❔ HOW TO PLAY</b></summary>
 <br />
@@ -124,6 +75,3 @@ The bot reads only the issue title, then closes the issue.
 <a href="#arcade"><img src="./assets/sss/footer.svg" width="100%" alt="Press start. Insert coin to play the repo arcade." /></a>
 
 </div>
-
-
-</details>
