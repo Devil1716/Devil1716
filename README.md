@@ -1,42 +1,46 @@
-<a href="https://devil1716.github.io/"><img src="./assets/profile-cover.svg" width="100%" alt="Sharan S — AI systems and software engineering. Agents, infrastructure, and real-world interfaces." /></a>
+<a href="https://devil1716.github.io/"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/main/assets/folio/cover-mobile.svg" />
+  <img src="./assets/folio/cover.svg" width="100%" alt="Sharan S. | Engineering portfolio: agents, inference and interfaces." />
+</picture></a>
 
-I'm a final-year B.Tech AI &amp; ML student at Amity University Bengaluru, building practical AI systems: agent runtimes, local inference, reliable backend services and human-centered software.
+I’m **Sharan S.**, a final-year AI &amp; ML student at Amity University Bengaluru. I build software that lets you see what an AI system actually did: which action it took, why it made a decision, and where it stopped.
 
-**Open to AI engineering, agentic AI and backend internships or early-career roles.**
-
-[Portfolio ↗](https://devil1716.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/sharan-s-171816s/) · [Email ↗](mailto:sharan071718@gmail.com) · [Repositories ↗](https://github.com/Devil1716?tab=repositories)
-
----
+**Open to internships and early-career roles** in AI engineering and backend development.<br />
+[Portfolio](https://devil1716.github.io/) · [LinkedIn](https://www.linkedin.com/in/sharan-s-171816s/) · [Email me](mailto:sharan071718@gmail.com)
 
 ## Selected work
 
-| Project | What I'm building |
-| :--- | :--- |
-| [**CognyxOS** ↗](https://github.com/Devil1716/CognyxOS) | AI-native agent runtime and desktop environment. Cross-platform execution, capability abstraction and virtualization. |
-| [**Cortex Notify** ↗](https://github.com/Devil1716/HackerRank-Orchestrator) | Memory-aware notification routing with deterministic decisions, evidence and a reproducible evaluation pipeline. |
-| [**Gemma Agent Phone** ↗](https://github.com/Devil1716/agent-phone-app) | Android app-control agent with local/relay inference, visible execution traces and safety checks. |
-| [**AgentIDE** ↗](https://github.com/Devil1716/AgentIDE) | Experimental desktop coding agent built around a VS Code distribution, local models and execution tracing. |
+<a href="https://github.com/Devil1716/CognyxOS"><img src="./assets/folio/01.svg" width="100%" alt="Case 01: CognyxOS. An exploded stack represents the layers of an agent runtime." /></a>
 
-## Open-source contributions
+**How does an agent work across desktop environments?** CognyxOS separates the agent’s request from the environment that executes it. The runtime, platform adapters and desktop interface live in one project. [Explore CognyxOS →](https://github.com/Devil1716/CognyxOS)
 
-Merged upstream changes, not just forks.
+<a href="https://github.com/Devil1716/HackerRank-Orchestrator"><img src="./assets/folio/02.svg" width="100%" alt="Case 02: Cortex Notify. A routing junction splits a message into three possible outcomes." /></a>
 
-| Upstream project | Contribution |
-| :--- | :--- |
-| **NVIDIA Megatron-LM** | [#4972](https://github.com/NVIDIA/Megatron-LM/pull/4972) — Fixed an import in the elastification workflow. |
-| **Android Wear OS Samples** | [#1415](https://github.com/android/wear-os-samples/pull/1415) — Added monochrome adaptive launcher icons. [#1416](https://github.com/android/wear-os-samples/pull/1416) — Expanded Gradle CI checks. [#1417](https://github.com/android/wear-os-samples/pull/1417) — Updated WearOAuth build tooling and dependencies. |
+**Which messages deserve an interruption?** Cortex Notify uses conversation history to route WhatsApp messages to `notify`, `digest` or `mute`. Each decision includes its evidence, so you can replay it and inspect where the router got it wrong. [Inspect the router and evaluation →](https://github.com/Devil1716/HackerRank-Orchestrator)
 
-## Beyond agents
+<a href="https://github.com/Devil1716/agent-phone-app"><img src="./assets/folio/03.svg" width="100%" alt="Case 03: Gemma Agent Phone. A gesture trace crosses an Android phone." /></a>
 
-- [**ARBOR**](https://github.com/Devil1716/arbor-dashboard) — Robotics control and telemetry dashboard.
-- [**Shack-Hartmann wavefront reconstruction**](https://github.com/Devil1716/isro-bah-challenge9-shwfs) — ISRO Bharatiya Antariksh Hackathon Challenge 9 baseline for optical wavefront reconstruction.
-- [**Kosh**](https://github.com/Devil1716/kosh) — Offline-first finance, group bill splitting and deterministic settlement.
+**What did the agent tap?** This Gemma-based Android project makes app-control actions visible in an execution trace. Inference can run on the phone or through a laptop relay. [See the Android agent →](https://github.com/Devil1716/agent-phone-app)
 
-## Engineering toolkit
+<a href="https://github.com/Devil1716/AgentIDE"><img src="./assets/folio/04.svg" width="100%" alt="Case 04: AgentIDE. Stacked editor windows reveal an execution trace." /></a>
 
-**AI &amp; systems** — Python · PyTorch · ONNX · Hugging Face · MCP · Linux
+**What happened between the prompt and the edit?** AgentIDE puts a local-model coding agent inside a VS Code-based desktop editor. Its iteration viewer lets you follow the steps instead of looking only at the final diff. [Open AgentIDE →](https://github.com/Devil1716/AgentIDE)
 
-**Product &amp; platform** — TypeScript · React · Kotlin · Android · Flutter · FastAPI · PostgreSQL · Docker · Git
+## Merged upstream
+
+**NVIDIA · Megatron-LM**<br />
+Fixed the `unwrap_model` import used by the elastification workflow. [Read the patch #4972](https://github.com/NVIDIA/Megatron-LM/pull/4972).
+
+**Android · Wear OS Samples**<br />
+Added [monochrome launcher icons #1415](https://github.com/android/wear-os-samples/pull/1415), extended [Gradle CI to more watch-face samples #1416](https://github.com/android/wear-os-samples/pull/1416), and refreshed the [WearOAuth sample’s build tooling #1417](https://github.com/android/wear-os-samples/pull/1417).
+
+## Elsewhere on my bench
+
+- [ARBOR](https://github.com/Devil1716/arbor-dashboard) · A robotics dashboard for control and telemetry.
+- [Shack–Hartmann reconstruction](https://github.com/Devil1716/isro-bah-challenge9-shwfs) · Reconstructing an optical wavefront from a spot pattern for the ISRO hackathon.
+- [Kosh](https://github.com/Devil1716/kosh) · An offline-first finance app for shared bills and settlements.
+
+[Browse all repositories →](https://github.com/Devil1716?tab=repositories)
 
 ## Activity
 
