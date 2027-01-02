@@ -1,3 +1,54 @@
+<a href="https://devil1716.github.io/"><img src="./assets/profile-cover.svg" width="100%" alt="Sharan S — AI systems and software engineering. Agents, infrastructure, and real-world interfaces." /></a>
+
+I'm a final-year B.Tech AI &amp; ML student at Amity University Bengaluru, building practical AI systems: agent runtimes, local inference, reliable backend services and human-centered software.
+
+**Open to AI engineering, agentic AI and backend internships or early-career roles.**
+
+[Portfolio ↗](https://devil1716.github.io/) · [LinkedIn ↗](https://www.linkedin.com/in/sharan-s-171816s/) · [Email ↗](mailto:sharan071718@gmail.com) · [Repositories ↗](https://github.com/Devil1716?tab=repositories)
+
+---
+
+## Selected work
+
+| Project | What I'm building |
+| :--- | :--- |
+| [**CognyxOS** ↗](https://github.com/Devil1716/CognyxOS) | AI-native agent runtime and desktop environment. Cross-platform execution, capability abstraction and virtualization. |
+| [**Cortex Notify** ↗](https://github.com/Devil1716/HackerRank-Orchestrator) | Memory-aware notification routing with deterministic decisions, evidence and a reproducible evaluation pipeline. |
+| [**Gemma Agent Phone** ↗](https://github.com/Devil1716/agent-phone-app) | Android app-control agent with local/relay inference, visible execution traces and safety checks. |
+| [**AgentIDE** ↗](https://github.com/Devil1716/AgentIDE) | Experimental desktop coding agent built around a VS Code distribution, local models and execution tracing. |
+
+## Open-source contributions
+
+Merged upstream changes, not just forks.
+
+| Upstream project | Contribution |
+| :--- | :--- |
+| **NVIDIA Megatron-LM** | [#4972](https://github.com/NVIDIA/Megatron-LM/pull/4972) — Fixed an import in the elastification workflow. |
+| **Android Wear OS Samples** | [#1415](https://github.com/android/wear-os-samples/pull/1415) — Added monochrome adaptive launcher icons. [#1416](https://github.com/android/wear-os-samples/pull/1416) — Expanded Gradle CI checks. [#1417](https://github.com/android/wear-os-samples/pull/1417) — Updated WearOAuth build tooling and dependencies. |
+
+## Beyond agents
+
+- [**ARBOR**](https://github.com/Devil1716/arbor-dashboard) — Robotics control and telemetry dashboard.
+- [**Shack-Hartmann wavefront reconstruction**](https://github.com/Devil1716/isro-bah-challenge9-shwfs) — ISRO Bharatiya Antariksh Hackathon Challenge 9 baseline for optical wavefront reconstruction.
+- [**Kosh**](https://github.com/Devil1716/kosh) — Offline-first finance, group bill splitting and deterministic settlement.
+
+## Engineering toolkit
+
+**AI &amp; systems** — Python · PyTorch · ONNX · Hugging Face · MCP · Linux
+
+**Product &amp; platform** — TypeScript · React · Kotlin · Android · Flutter · FastAPI · PostgreSQL · Docker · Git
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph.svg" />
+  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" width="100%" />
+</picture>
+
+<details>
+<summary><strong>Enter the original retro arcade</strong> · animated room, achievements, live repository stats and interactive quests</summary>
+
 <div align="center">
 
 <img src="./assets/hero-room.gif" width="100%" alt="Sharan S (@Devil1716) coding in a pixel art room at night" />
@@ -57,12 +108,6 @@
 
 <img src="./assets/sss/h-7.svg" width="100%" alt="Stage 07 battle log" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph.svg" />
-  <img alt="Pac Man eating Sharan's contributions" src="https://raw.githubusercontent.com/Devil1716/Devil1716/output/pacman-contribution-graph-dark.svg" />
-</picture>
-
 <details>
 <summary><b>❔ HOW TO PLAY</b></summary>
 <br />
@@ -75,3 +120,6 @@ The bot reads only the issue title, then closes the issue.
 <a href="#arcade"><img src="./assets/sss/footer.svg" width="100%" alt="Press start. Insert coin to play the repo arcade." /></a>
 
 </div>
+
+
+</details>
