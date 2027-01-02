@@ -1,6 +1,6 @@
 <a href="https://devil1716.github.io/"><picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/main/assets/folio/cover-mobile.svg" />
-  <img src="./assets/folio/cover.svg" width="100%" alt="Sharan S. | Engineering portfolio: agents, inference and interfaces." />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Devil1716/Devil1716/main/assets/folio/scifi/cover-mobile.svg" />
+  <img src="./assets/folio/scifi/cover.svg" width="100%" alt="Sharan S. | Engineering portfolio: agents, inference and interfaces." />
 </picture></a>
 
 I’m **Sharan S.**, a final-year AI &amp; ML student at Amity University Bengaluru. I build software that lets you see what an AI system actually did: which action it took, why it made a decision, and where it stopped.
@@ -10,19 +10,19 @@ I’m **Sharan S.**, a final-year AI &amp; ML student at Amity University Bengal
 
 ## Selected work
 
-<a href="https://github.com/Devil1716/CognyxOS"><img src="./assets/folio/01.svg" width="100%" alt="Case 01: CognyxOS. An exploded stack represents the layers of an agent runtime." /></a>
+<a href="https://github.com/Devil1716/CognyxOS"><img src="./assets/folio/scifi/01.svg" width="100%" alt="Case 01: CognyxOS. An exploded stack represents the layers of an agent runtime." /></a>
 
 **How does an agent work across desktop environments?** CognyxOS separates the agent’s request from the environment that executes it. The runtime, platform adapters and desktop interface live in one project. [Explore CognyxOS →](https://github.com/Devil1716/CognyxOS)
 
-<a href="https://github.com/Devil1716/HackerRank-Orchestrator"><img src="./assets/folio/02.svg" width="100%" alt="Case 02: Cortex Notify. A routing junction splits a message into three possible outcomes." /></a>
+<a href="https://github.com/Devil1716/HackerRank-Orchestrator"><img src="./assets/folio/scifi/02.svg" width="100%" alt="Case 02: Cortex Notify. A routing junction splits a message into three possible outcomes." /></a>
 
 **Which messages deserve an interruption?** Cortex Notify uses conversation history to route WhatsApp messages to `notify`, `digest` or `mute`. Each decision includes its evidence, so you can replay it and inspect where the router got it wrong. [Inspect the router and evaluation →](https://github.com/Devil1716/HackerRank-Orchestrator)
 
-<a href="https://github.com/Devil1716/agent-phone-app"><img src="./assets/folio/03.svg" width="100%" alt="Case 03: Gemma Agent Phone. A gesture trace crosses an Android phone." /></a>
+<a href="https://github.com/Devil1716/agent-phone-app"><img src="./assets/folio/scifi/03.svg" width="100%" alt="Case 03: Gemma Agent Phone. A gesture trace crosses an Android phone." /></a>
 
 **What did the agent tap?** This Gemma-based Android project makes app-control actions visible in an execution trace. Inference can run on the phone or through a laptop relay. [See the Android agent →](https://github.com/Devil1716/agent-phone-app)
 
-<a href="https://github.com/Devil1716/AgentIDE"><img src="./assets/folio/04.svg" width="100%" alt="Case 04: AgentIDE. Stacked editor windows reveal an execution trace." /></a>
+<a href="https://github.com/Devil1716/AgentIDE"><img src="./assets/folio/scifi/04.svg" width="100%" alt="Case 04: AgentIDE. Stacked editor windows reveal an execution trace." /></a>
 
 **What happened between the prompt and the edit?** AgentIDE puts a local-model coding agent inside a VS Code-based desktop editor. Its iteration viewer lets you follow the steps instead of looking only at the final diff. [Open AgentIDE →](https://github.com/Devil1716/AgentIDE)
 
